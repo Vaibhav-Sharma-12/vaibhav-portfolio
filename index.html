@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaibhav Sharma - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css?v=7">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <ul class="nav-links">
+                <div class="active-indicator"></div>
+                <li><a href="#about" class="active">About Me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content (Bento Grid) -->
+        <main class="main-content">
+            <div class="bento-grid">
+                
+                <!-- Hero & About Box (Combined) -->
+                <div class="bento-item profile-box" id="about">
+                    <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2rem; flex-shrink: 0; min-width: 250px;">
+                        <div class="profile-image-container" style="width: 220px; height: 220px; border-width: 8px;">
+                            <img src="assets/real_profile.jpg" alt="Vaibhav Sharma" class="profile-image">
+                        </div>
+                        <div style="text-align: center;">
+                            <h1 style="font-size: 2.8rem; margin-bottom: 0.5rem; font-weight: 700; line-height: 1.1;">Vaibhav Sharma</h1>
+                            <p style="font-size: 1.15rem; opacity: 0.85; font-weight: 500; letter-spacing: 0.5px;">CSE' 28 | B.Tech | AI/ML</p>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h2 style="font-size: 2.6rem; margin-bottom: 1.5rem;">About Me</h2>
+                        <p style="font-size: 1.15rem; opacity: 0.9; line-height: 1.7; margin-bottom: 1.2rem;">I am a B.Tech CSE student at Faculty of Technology, University of Delhi, with a CGPA of 8.23.</p>
+                        <p style="font-size: 1.15rem; opacity: 0.9; line-height: 1.7; margin-bottom: 1.2rem;">Passionate about Data Science, AI, and Software Development. I strongly believe in learning through practical experience. Previously, I worked as a Software Engineer Intern at Picapool, and I am currently working as a Data Science Intern at CRIS.</p>
+                        <p style="font-size: 1.15rem; opacity: 0.9; line-height: 1.7;">I am always eager to learn, build, and contribute to impactful projects while continuously growing as a technology professional.</p>
+                    </div>
+                </div>
+
+                <!-- Abstract Visual Box -->
+                <div class="bento-item visual-box" style="grid-column: span 1; grid-row: span 2; padding: 0;">
+                    <img src="assets/tech_abstract.png" alt="Tech Abstract Art" class="abstract-art" style="height: 100%; width: 100%; object-fit: cover; border-radius: inherit;">
+                </div>
+
+                <!-- Middle Group (Certifications & Experience) -->
+                <div class="middle-group">
+                    <!-- Certifications Box -->
+                    <div class="bento-item info-box cert-box">
+                        <div class="info-group" style="width: 100%;">
+                            <h3>Certifications</h3>
+                            <ul class="desc-list-small cert-links" style="list-style: none; padding-left: 0;">
+                                <li style="margin-bottom: 0.8rem;"><strong>ACE(M) Hack CBS Codefest 2.0</strong><br><span style="font-size: 0.75rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.5px;">Shaheed Sukhdev College of Business Studies, DU</span><br><a href="assets/cert2.jpg" target="_blank">View Certificate ↗</a></li>
+                                <li style="margin-bottom: 0.8rem;"><strong>Devcation Delhi 2026</strong><br><span style="font-size: 0.75rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.5px;">IIT Delhi</span><br><a href="assets/cert3.jpg" target="_blank">View Certificate ↗</a></li>
+                                <li style="margin-bottom: 0;"><strong>Road Safety Hackathon 2025</strong><br><span style="font-size: 0.75rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.5px;">NHAI and HOAI</span><br><a href="assets/cert1.jpg" target="_blank">View Certificate ↗</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience Box 1 -->
+                    <div class="bento-item exp-box" id="experience" style="background-color: var(--color-teal-light);">
+                        <div class="exp-header">
+                            <h3>Data Science Intern</h3>
+                            <span class="company">Centre for Railway Information Systems(CRIS)</span>
+                        </div>
+                        <p class="date">June 2026 - Present</p>
+                        <ul class="desc-list">
+                            <li>Developing a multimodal complaint classification pipeline using text, audio, and image data.</li>
+                            <li>Benchmarking ML/DL models (Accuracy, Precision, Recall, F1).</li>
+                            <li>Conducting EDA to improve dataset quality.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Box 2 -->
+                    <div class="bento-item exp-box dark-box" style="background-color: var(--color-dark-grey);">
+                        <div class="exp-header">
+                            <h3>Software Engineer Intern</h3>
+                            <span class="company">Picapool - UoD Incubated Startup</span>
+                        </div>
+                        <p class="date">Sept 2025 - Nov 2025</p>
+                        <ul class="desc-list">
+                            <li>Architected AI-driven request routing pipeline via graph modeling.</li>
+                            <li>Developed 25+ production REST APIs serving ~1k MAU.</li>
+                            <li>Optimized relational schema (20+ entities), improving latency by ~35%.</li>
+                        </ul>
+                        <a href="assets/picapool_approval.pdf" target="_blank" style="display: inline-block; margin-top: 0.5rem; color: var(--color-accent); font-weight: 600; text-decoration: none; padding: 0.3rem 0.8rem; border: 1px solid var(--color-accent); border-radius: 20px; transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='var(--color-accent)'; this.style.color='#0a0a0a';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='var(--color-accent)';">View Official Endorsement ↗</a>
+                    </div>
+                </div>
+
+                <!-- Project: AstraStudy -->
+                <div class="bento-item project-box" id="projects">
+                    <img src="assets/astra_study_1784185470585.png" alt="AstraStudy" class="project-img">
+                    <div class="project-overlay">
+                        <div class="project-content">
+                            <h3>AstraStudy</h3>
+                            <p>AI-Powered YouTube Study Platform</p>
+                            <ul class="desc-list-small">
+                                <li>Built AI study companion transforming YouTube videos into summaries, flashcards, quizzes, and PDF notes using Groq LLaMA models.</li>
+                                <li>Implemented parallel processing with Promise.allSettled(), reducing time by 40%.</li>
+                                <li>Built Chrome MV3 extension with SPA navigation detection and adaptive quiz engine.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: ShadowTrade -->
+                <div class="bento-item project-box">
+                    <img src="assets/shadow_trade_1784185480970.png" alt="ShadowTrade" class="project-img">
+                    <div class="project-overlay">
+                        <div class="project-content">
+                            <h3>ShadowTrade</h3>
+                            <p>Financial Fraud Detection System</p>
+                            <ul class="desc-list-small">
+                                <li>Developed platform using graph analytics to identify insider trading, pump-and-dump, and wash trading; achieved 100% detection rate.</li>
+                                <li>Implemented multi-signal scoring: Volume Z-Score, Graph Hop Distance, News Proximity, Isolation Forest ML.</li>
+                                <li>Built Streamlit dashboard with Pyvis network graphs and explainable alerts.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Education Box -->
+                <div class="bento-item info-box education-box" id="education">
+                    <div class="info-group" style="width: 100%; display: flex; flex-direction: column; gap: 2rem;">
+                        <h3 style="font-size: 2.2rem; margin-bottom: 1rem; text-align: left; width: 100%;">Education</h3>
+                        <div class="edu-row">
+                            <div class="edu-item">
+                                <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0.4rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                    <img src="assets/fot_logo_enhanced.png" alt="FOT Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;">
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1.3rem; margin-bottom: 0.4rem;">B.Tech CSE (AI/ML)</h4>
+                                    <p style="font-size: 1.05rem; opacity: 0.8; line-height: 1.4;">Faculty of Technology, University of Delhi<br>(2024-2028) • Current CGPA: 8.23</p>
+                                </div>
+                            </div>
+                            <div class="edu-item">
+                                <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                    <img src="assets/kv_logo_enhanced.png" alt="Kendriya Vidyalaya Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; transform: scale(1.15) translateX(6%);">
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1.3rem; margin-bottom: 0.4rem;">12th Grade (PCM)</h4>
+                                    <p style="font-size: 1.05rem; opacity: 0.8; line-height: 1.4;">Kendriya Vidyalaya No. 2, Sirsa<br>CBSE • 89.8%</p>
+                                </div>
+                            </div>
+                            <div class="edu-item" style="margin-bottom: 0;">
+                                <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0.4rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                    <img src="assets/satluj_logo_enhanced.png" alt="Satluj Public School Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;">
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 1.3rem; margin-bottom: 0.4rem;">10th Grade (Science)</h4>
+                                    <p style="font-size: 1.05rem; opacity: 0.8; line-height: 1.4;">Satluj Public School, Sirsa<br>CBSE • 91.4%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Box (Moved to Bottom) -->
+                <div class="bento-item skills-box" id="skills">
+                    <h3 style="margin-bottom: 2.5rem; font-size: 2.2rem; text-align: center;">Top Skills</h3>
+                    <div class="skills-row">
+                        <div style="flex: 1; text-align: center;">
+                            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;">Languages</p>
+                            <div class="skills-tags" style="justify-content: center;">
+                                <span>Python</span>
+                                <span>C</span>
+                                <span>C++</span>
+                                <span>SQL</span>
+                            </div>
+                        </div>
+                        <div style="flex: 1; text-align: center; border-left: 1px solid rgba(0,0,0,0.1); border-right: 1px solid rgba(0,0,0,0.1);">
+                            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;">Core Tech & AI/ML</p>
+                            <div class="skills-tags" style="justify-content: center;">
+                                <span>Machine Learning</span>
+                                <span>Data Structures</span>
+                                <span>Algorithms</span>
+                                <span>DBMS</span>
+                                <span>OS</span>
+                                <span>System Architecture</span>
+                            </div>
+                        </div>
+                        <div style="flex: 1; text-align: center;">
+                            <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;">Tools</p>
+                            <div class="skills-tags" style="justify-content: center;">
+                                <span>Git</span>
+                                <span>GitHub</span>
+                                <span>VS Code</span>
+                                <span>Google Colab</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Box -->
+                <div class="bento-item contact-box" id="contact">
+                    <div style="flex: 1;">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always eager to learn, build, and contribute to impactful projects. Drop a message or download my resume!</p>
+                        <div class="contact-links" style="margin-top: 0; display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="display: flex; gap: 1rem; width: 100%;">
+                                <a href="mailto:vaibhavbhardwaj6412@gmail.com" class="btn contact-btn" style="flex: 1; text-align: center;">Email ✉</a>
+                                <a href="https://www.linkedin.com/in/vaibhav-sharma-77a09a325" target="_blank" class="btn contact-btn" style="flex: 1; text-align: center;">LinkedIn 💼</a>
+                            </div>
+                            <a href="assets/resume.pdf" download="Vaibhav_Sharma_Resume.pdf" class="btn contact-btn" style="background-color: var(--color-orange); border-color: var(--color-orange); color: #4a2c00; font-weight: 700; width: 100%; text-align: center;">Download Resume 📄</a>
+                        </div>
+                    </div>
+                    <div style="flex: 1; width: 100%;">
+                        <form action="https://api.web3forms.com/submit" method="POST" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <input type="hidden" name="access_key" value="e9bf50ba-0830-4730-af44-9ce34662f17b">
+                            <input type="text" name="name" placeholder="Your Name" required style="padding: 1rem; border-radius: 12px; font-family: inherit; font-size: 1.05rem; color: white;">
+                            <input type="email" name="email" placeholder="Your Email" required style="padding: 1rem; border-radius: 12px; font-family: inherit; font-size: 1.05rem; color: white;">
+                            <textarea name="message" placeholder="Your Message" required rows="4" style="padding: 1rem; border-radius: 12px; font-family: inherit; resize: none; font-size: 1.05rem; color: white;"></textarea>
+                            <button type="submit" class="btn contact-btn" style="width: auto; align-self: flex-start; cursor: pointer; font-size: 1.1rem; padding: 0.8rem 2rem;">Send Message 🚀</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
