@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vaibhav Sharma - Portfolio</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css?v=14">
+    <link rel="stylesheet" href="index.css?v=19">
 </head>
 <body>
     <div class="app-container">
@@ -98,16 +98,17 @@
                 <div class="projects-group" id="projects">
                     <!-- Project: AstraStudy -->
                     <div class="bento-item project-box">
-                        <img src="assets/astra_study_1784185470585.png" alt="AstraStudy" class="project-img">
+                        <img src="assets/astrastudy_project.png" alt="AstraStudy" class="project-img">
                     <div class="project-overlay">
                         <div class="project-content">
                             <h3>AstraStudy</h3>
                             <p>AI-Powered YouTube Study Platform</p>
                             <ul class="desc-list-small">
-                                <li>Built AI study companion transforming YouTube videos into summaries, flashcards, quizzes, and PDF notes using Groq LLaMA models.</li>
-                                <li>Implemented parallel processing with Promise.allSettled(), reducing time by 40%.</li>
-                                <li>Built Chrome MV3 extension with SPA navigation detection and adaptive quiz engine.</li>
+                                <li>Uses a language model to extract key points from YouTube videos and generates concise summaries and interactive flashcards.</li>
+                                <li>Stateful quiz engine creates MCQs from video content, records answers in real time, and restores full quiz state on revisit.</li>
+                                <li>Full-Stack Next.js with React, Tailwind CSS, SQLite DB, and one-click PDF export of complete results.</li>
                             </ul>
+                            <a href="https://github.com/Vaibhav-Sharma-12/AstraStudy.git" target="_blank" style="display: inline-block; margin-top: 0.8rem; color: var(--color-accent); font-weight: 600; text-decoration: none; padding: 0.3rem 0.8rem; border: 1px solid var(--color-accent); border-radius: 20px; transition: all 0.3s ease; font-size: 0.85rem;" onmouseover="this.style.backgroundColor='var(--color-accent)'; this.style.color='#0a0a0a';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='var(--color-accent)';">View on GitHub ↗</a>
                         </div>
                     </div>
                 </div>
@@ -129,7 +130,7 @@
                     </div>
                     <!-- Project: ShadowTrade -->
                     <div class="bento-item project-box" onclick="window.open('https://github.com/Vaibhav-Sharma-12/ShadowTrade', '_blank')">
-                        <img src="assets/shadow_trade.png" alt="ShadowTrade" class="project-img">
+                        <img src="assets/shadow_trade_1784185480970.png" alt="ShadowTrade" class="project-img">
                         <div class="project-overlay">
                             <div class="project-content">
                                 <h3>ShadowTrade</h3>
@@ -167,8 +168,8 @@
                         <h3 style="font-size: 2.2rem; margin-bottom: 1rem; text-align: left; width: 100%;">Education</h3>
                         <div class="edu-row">
                             <div class="edu-item">
-                                <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0.4rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
-                                    <img src="assets/fot_logo_enhanced.png" alt="FOT Logo" style="width: 100%; height: 100%; object-fit: contain; border-radius: 50%;">
+                                <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease; overflow: hidden;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                    <img src="assets/fot_logo_enhanced.png" alt="FOT Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
                                 </div>
                                 <div>
                                     <h4 style="font-size: 1.3rem; margin-bottom: 0.4rem;">B.Tech CSE (AI/ML)</h4>
@@ -177,7 +178,7 @@
                             </div>
                             <div class="edu-item">
                                 <div style="width: 80px; height: 80px; flex-shrink: 0; background: white; border-radius: 50%; padding: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); border: 2px solid rgba(255,255,255,0.9); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
-                                    <img src="assets/kv_logo_enhanced.png" alt="Kendriya Vidyalaya Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; transform: scale(1.15) translateX(6%);">
+                                    <img src="assets/kv_logo_enhanced.png" alt="Kendriya Vidyalaya Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
                                 </div>
                                 <div>
                                     <h4 style="font-size: 1.3rem; margin-bottom: 0.4rem;">12th Grade (PCM)</h4>

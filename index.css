@@ -365,10 +365,9 @@ body {
 .project-overlay {
     position: absolute;
     bottom: 0; left: 0; right: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    background: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.8) 40%, rgba(0,0,0,0.4) 70%, transparent 100%);
     padding: 2rem;
     color: white;
-    opacity: 0.9;
     transition: var(--transition-smooth);
 }
 
@@ -377,8 +376,7 @@ body {
 }
 
 .project-box:hover .project-overlay {
-    opacity: 1;
-    padding-bottom: 2.5rem;
+    background: linear-gradient(to top, rgba(0,0,0,0.98) 0%, rgba(0,0,0,0.9) 50%, rgba(0,0,0,0.6) 80%, rgba(0,0,0,0.3) 100%);
 }
 
 .project-content h3 {
