@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vaibhav Sharma - Portfolio</title>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css?v=7">
+    <link rel="stylesheet" href="index.css?v=14">
 </head>
 <body>
     <div class="app-container">
@@ -94,9 +94,11 @@
                     </div>
                 </div>
 
-                <!-- Project: AstraStudy -->
-                <div class="bento-item project-box" id="projects">
-                    <img src="assets/astra_study_1784185470585.png" alt="AstraStudy" class="project-img">
+                <!-- Projects Section -->
+                <div class="projects-group" id="projects">
+                    <!-- Project: AstraStudy -->
+                    <div class="bento-item project-box">
+                        <img src="assets/astra_study_1784185470585.png" alt="AstraStudy" class="project-img">
                     <div class="project-overlay">
                         <div class="project-content">
                             <h3>AstraStudy</h3>
@@ -125,6 +127,21 @@
                             <a href="https://github.com/Vaibhav-Sharma-12/vaibhav-portfolio.git" target="_blank" style="display: inline-block; margin-top: 0.8rem; color: var(--color-accent); font-weight: 600; text-decoration: none; padding: 0.3rem 0.8rem; border: 1px solid var(--color-accent); border-radius: 20px; transition: all 0.3s ease; font-size: 0.85rem;" onmouseover="this.style.backgroundColor='var(--color-accent)'; this.style.color='#0a0a0a';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='var(--color-accent)';">View on GitHub ↗</a>
                         </div>
                     </div>
+                    <!-- Project: ShadowTrade -->
+                    <div class="bento-item project-box" onclick="window.open('https://github.com/Vaibhav-Sharma-12/ShadowTrade', '_blank')">
+                        <img src="assets/shadow_trade.png" alt="ShadowTrade" class="project-img">
+                        <div class="project-overlay">
+                            <div class="project-content">
+                                <h3>ShadowTrade</h3>
+                                <p>A simulated stock trading platform utilizing live market data.</p>
+                                <ul class="desc-list-small" style="list-style-type: none; padding-left: 0; margin-top: 1rem;">
+                                    <li style="margin-bottom: 0.5rem;">• <span style="font-weight: 600; color: #add8e6;">Tech Stack:</span> Python, Flask, Yahoo Finance API</li>
+                                    <li style="margin-bottom: 0.5rem;">• Features real-time price fetching, portfolio tracking, and interactive charting.</li>
+                                    <li>• <span style="font-weight: 600; color: #ffeb3b;">View on GitHub ↗</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Project: ShadowTrade -->
@@ -142,8 +159,7 @@
                         </div>
                     </div>
                 </div>
-
-
+                </div> <!-- End of projects-group -->
 
                 <!-- Education Box -->
                 <div class="bento-item info-box education-box" id="education">
@@ -243,6 +259,6 @@
             </div>
         </main>
     </div>
-    <script src="script.js"></script>
+    <script src="script.js?v=3"></script>
 </body>
 </html>

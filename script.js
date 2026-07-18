@@ -92,31 +92,43 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Scroll spy for sections
-    const sections = document.querySelectorAll('.bento-item[id]');
-    const scrollSpyOptions = {
-        threshold: 0.3,
-        rootMargin: '0px 0px -20% 0px'
-    };
+    // Bulletproof Scroll spy for sections based on middle of the screen
+    const navLinksArray = Array.from(document.querySelectorAll('.nav-links a:not(.active-indicator)'));
+    const sections = navLinksArray.map(link => {
+        const href = link.getAttribute('href');
+        return href && href.startsWith('#') ? document.querySelector(href) : null;
+    }).filter(Boolean);
     
-    const scrollSpyObserver = new IntersectionObserver((entries) => {
+    window.addEventListener('scroll', () => {
         if (isClickScrolling) return;
 
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const id = entry.target.getAttribute('id');
-                const matchingLink = document.querySelector(`.nav-links a[href="#${id}"]`);
-                if (matchingLink) {
-                    navLinks.forEach(l => l.classList.remove('active'));
-                    matchingLink.classList.add('active');
-                    updateIndicator(matchingLink);
-                }
+        let closestSection = null;
+        let minDistance = Infinity;
+        const middleOfScreen = window.innerHeight / 2;
+
+        sections.forEach(section => {
+            const rect = section.getBoundingClientRect();
+            // Calculate the distance from the middle of the section to the middle of the screen
+            const sectionMiddle = rect.top + (rect.height / 2);
+            const distance = Math.abs(middleOfScreen - sectionMiddle);
+
+            if (distance < minDistance) {
+                minDistance = distance;
+                closestSection = section;
             }
         });
-    }, scrollSpyOptions);
 
-    sections.forEach(section => {
-        scrollSpyObserver.observe(section);
+        if (closestSection) {
+            const id = closestSection.getAttribute('id');
+            const matchingLink = document.querySelector(`.nav-links a[href="#${id}"]`);
+            const currentActive = document.querySelector('.nav-links a.active');
+            
+            if (matchingLink && matchingLink !== currentActive) {
+                if (currentActive) currentActive.classList.remove('active');
+                matchingLink.classList.add('active');
+                updateIndicator(matchingLink);
+            }
+        }
     });
 
     // Initial position
